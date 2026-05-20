@@ -15,7 +15,7 @@ from openpyxl import load_workbook
 
 BASE_DIR = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
 TEMPLATE_DOCX = BASE_DIR / "modelo_controle.docx"
-DEFAULT_OUTPUT_NAME = "controle_maio_preenchido.docx"
+DEFAULT_OUTPUT_NAME = "controle_preenchido.docx"
 
 TYPE_LABELS = ["RESTR.", "LTS", "CONVAL", "LIC. COMP."]
 PLACE_LABELS = ["CASA", "QUARTEL"]

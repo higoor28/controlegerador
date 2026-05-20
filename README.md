@@ -35,7 +35,7 @@ No final, ele mostrara um link publico parecido com `https://gerador-controle.on
 python gerar_controle.py "C:\caminho\planilha.xlsx" -o "C:\caminho\controle_preenchido.docx"
 ```
 
-Se `-o` não for informado, o programa cria `controle_maio_preenchido.docx` na mesma pasta da planilha.
+Se `-o` não for informado, o programa cria `controle_preenchido.docx` na mesma pasta da planilha.
 
 ## Instalação de dependências
 

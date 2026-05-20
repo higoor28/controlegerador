@@ -315,7 +315,7 @@ PAGE = b"""<!doctype html>
       <aside class="side">
         <h2>Saida</h2>
         <p>O arquivo gerado sera baixado como documento Word.</p>
-        <span class="pill">controle_maio_preenchido.docx</span>
+        <span class="pill">controle_preenchido.docx</span>
       </aside>
     </main>
   </div>
